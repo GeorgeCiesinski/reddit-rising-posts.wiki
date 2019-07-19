@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the reddit-rising-posts wiki!
 
 This wiki will hold the documentation for this bot. 
